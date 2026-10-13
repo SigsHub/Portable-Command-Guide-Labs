@@ -1,0 +1,7 @@
+interface range g0/0-3
+spanning-tree portfast
+spanning-tree bpduguard enable NOTE: By default his setting is disabled
+spanning-tree bpduguard disable
+errdisable recovery interval 400
+show spanning-tree summary totals 
+spanning-tree portfast bpduguard default

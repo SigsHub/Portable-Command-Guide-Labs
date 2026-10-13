@@ -1,0 +1,7 @@
+spanning-tree vlan 5 hello-time 4
+spanning-tree vlan 5 forward-time 20
+spanning-tree vlan 5 max-age 25
+
+NOTE: Range is 1 to 10 seconds with default 2 seconds.
+NOTE: forward-time is range 4 to 30 seconds with default 15 seconds.
+NOTE: max-age is rnage 6 to 40 seconds with default 20 seconds.

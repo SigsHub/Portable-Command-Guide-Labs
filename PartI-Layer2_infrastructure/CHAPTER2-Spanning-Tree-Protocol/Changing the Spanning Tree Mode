@@ -1,0 +1,8 @@
+spanning-tree mode pvst
+spanning-tree mode mst
+spanning-tree mst configuration
+spanning-tree mode rapid-pvst
+clear spanning-tree detected-protocols
+
+do copy running-config startup-config
+

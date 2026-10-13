@@ -1,0 +1,2 @@
+spanning-tree portfast bpdufilter default
+spanning-tree portfast

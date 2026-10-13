@@ -1,0 +1,2 @@
+spanning-tree vlan 5 root primary
+spanning-tree vlan 5 root primary diameter 6

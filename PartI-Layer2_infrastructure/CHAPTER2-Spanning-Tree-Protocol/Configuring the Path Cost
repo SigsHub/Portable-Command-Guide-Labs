@@ -1,0 +1,3 @@
+interface g0/0
+spanning-tree cost 100000
+spanning-tree vlan 5 cost 1500000

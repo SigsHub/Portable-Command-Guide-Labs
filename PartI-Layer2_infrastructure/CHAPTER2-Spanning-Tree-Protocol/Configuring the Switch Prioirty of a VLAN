@@ -1,0 +1,4 @@
+!! Warning Cisco recommends to use the root-primary and root secondary command instead of the command below !!
+spanning-tree vlan 5 priority 12288
+
+Note: Increments of 4096 only

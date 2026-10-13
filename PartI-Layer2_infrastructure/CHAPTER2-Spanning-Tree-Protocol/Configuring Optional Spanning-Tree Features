@@ -1,0 +1,9 @@
+interface g0/0
+spanning-tree portfast
+spanning-tree portfast disable
+spanning-tree portfast edge
+spanning-tree portfast network
+spanning-tree portfast trunk
+spanning-tree portfast default     NOTE: Can be overidden by disbale command in globale config mode.
+
+show spanning-tree interface g0/0 portfast
